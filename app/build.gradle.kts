@@ -13,8 +13,8 @@ android {
         applicationId = "me.mauri.maucentral"
         minSdk = 26
         targetSdk = 35
-        versionCode = 2
-        versionName = "1.1"
+        versionCode = 3
+        versionName = "1.2"
         // shared A.R.T. master overlay on .30 (URL + HA token), from git-ignored local.properties; empty = this device only
         val local = Properties().apply { rootProject.file("local.properties").takeIf { it.exists() }?.reader()?.use(::load) }
         buildConfigField("String", "OVERLAY_MASTER", "\"${local.getProperty("overlay.master", "")}\"")
